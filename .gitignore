@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Cypress generated artifacts (not part of source)
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# TypeScript build output
+dist/
+*.js.map
+
+# Environment / OS
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+.env
+.env.*
+!.env.example
+cypress.env.json
+*.log

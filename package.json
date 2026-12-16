@@ -1,0 +1,21 @@
+{
+  "name": "test-task-ctek-cypress",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:headed": "cypress run --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.3.1",
+    "cypress": "^15.11.0",
+    "playwright": "^1.58.2",
+    "typescript": "^5.9.3"
+  }
+}
